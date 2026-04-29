@@ -18,9 +18,12 @@ const commands = [
           { name: 'serveur-minecraft.com (24h)',       value: 4 },
         )
     ),
-  new SlashCommandBuilder()
-    .setName('statut')
-    .setDescription('Voir le temps restant pour chaque site de vote'),
+  new SlashCommandBuilder().setName('statut').setDescription('Voir le temps restant pour chaque site'),
+  new SlashCommandBuilder().setName('liens').setDescription('Affiche tous les liens de vote'),
+  new SlashCommandBuilder().setName('rappel').setDescription('Active ou désactive les pings automatiques'),
+  new SlashCommandBuilder().setName('reset').setDescription('Remet tous les cooldowns à zéro'),
+  new SlashCommandBuilder().setName('prochain').setDescription('Affiche les sites disponibles maintenant'),
+  new SlashCommandBuilder().setName('nasir').setDescription('👑'),
 ].map(c => c.toJSON());
 
 const rest = new REST({ version: '10' }).setToken(TOKEN);
